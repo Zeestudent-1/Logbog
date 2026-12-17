@@ -111,3 +111,14 @@ Jeg arbejdede videre med C# og lærte om blandt andet loops, arrays og switch. J
 19. oktober 2026
 
 Jeg startede på en ny version af mit Pong spil i C#. Jeg begyndte med at lave en velkomst, hvor spilleren kan skrive sit navn. Jeg lavede også variabler til spillerens score og computerens score. Derefter arbejdede jeg med at tegne banen og placere bolden og de to bat. Jeg brugte for loops til at tegne banen og if sætninger til at bestemme hvor tingene skulle være. Jeg fik også lavet styring af spillerens bat med pil op og pil ned. Til sidst arbejdede jeg med boldens bevægelse og lavede if sætninger, så bolden skifter retning når den rammer toppen eller bunden af banen.
+
+14. December 2026
+Jeg arbejdede idag videre med mit Pong spil i C#.
+
+Jeg fik bolden til at bevæge sig automatisk og lavede styring af spillerens bat med pil op og pil ned.
+
+Jeg arbejdede også med computerens bat så det følger bolden. Jeg lavede if sætninger som tjekker om bolden rammer et af battende eller bliver misset.
+
+Jeg fik også score til at virke så spilleren og computeren kan få point. Når bolden bliver misset starter den i midten igen.
+
+Til sidst lavede jeg en lille pause mellem boldens bevægelser så spillet ikke kører for hurtigt.
